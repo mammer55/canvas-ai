@@ -1,0 +1,8 @@
+backend/.env
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+backend/__pycache__/
+__pycache__/
+*.pyc
+.DS_Store

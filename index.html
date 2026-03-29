@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Canvas AI</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-avatar">🎓</div>
+      <div class="header-info">
+        <div class="header-name">Canvas AI</div>
+        <div class="header-status online">active</div>
+      </div>
+    </header>
+
+    <!-- Message list -->
+    <main id="messages" class="messages-container" aria-live="polite" aria-label="Chat messages">
+      <!-- Messages rendered by app.js -->
+    </main>
+
+    <!-- Input area -->
+    <footer class="input-area">
+      <div class="input-wrapper">
+        <textarea
+          id="message-input"
+          placeholder="Message"
+          rows="1"
+          autocomplete="off"
+          autocorrect="on"
+          spellcheck="true"
+          aria-label="Type a message"
+        ></textarea>
+      </div>
+      <button id="send-btn" class="send-btn" disabled aria-label="Send message">
+        <!-- Up-arrow send icon -->
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </footer>
+
+  </div>
+
+  <!-- Error toast -->
+  <div id="error-toast" class="error-toast" role="alert" aria-live="assertive"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
