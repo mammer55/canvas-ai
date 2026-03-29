@@ -1,6 +1,7 @@
 // app.js — Canvas AI chat frontend
-// API base URL — change this if deployed to a remote server
-const API_BASE = "http://localhost:5001";
+// API base URL — points to the Mac's local network IP so iPhone can reach it
+// If your Mac's IP changes, update this (check System Settings → Wi-Fi → Details)
+const API_BASE = "http://192.168.4.201:5001";
 
 // ── State ─────────────────────────────────────────────────────────────────
 

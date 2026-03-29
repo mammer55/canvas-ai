@@ -1,0 +1,39 @@
+2026-03-29 13:41:51 [INFO] state_manager: Database initialized.
+2026-03-29 13:41:51 [INFO] __main__: Syncing Canvas assignments...
+2026-03-29 13:41:57 [INFO] canvas_client: Fetched 4 upcoming assignments from Canvas.
+2026-03-29 13:41:57 [INFO] state_manager: Upserted 4 assignments.
+2026-03-29 13:41:57 [INFO] __main__: Canvas sync complete: 4 assignments.
+2026-03-29 13:41:57 [INFO] __main__: Flask API running on http://0.0.0.0:5001
+ * Serving Flask app 'server'
+ * Debug mode: off
+2026-03-29 13:41:57 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.4.201:5001
+2026-03-29 13:41:57 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-03-29 13:41:57 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-29 13:41:57 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-29 13:41:57 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-03-29 13:41:57 [INFO] __main__: Scheduler running — check-ins at 10:00 and 20:00 America/New_York. Ctrl+C to stop.
+2026-03-29 13:41:57 [INFO] apscheduler.scheduler: Added job "run_scheduled_checkin" to job store "default"
+2026-03-29 13:41:57 [INFO] apscheduler.scheduler: Added job "run_scheduled_checkin" to job store "default"
+2026-03-29 13:41:57 [INFO] apscheduler.scheduler: Added job "sync_canvas" to job store "default"
+2026-03-29 13:41:57 [INFO] apscheduler.scheduler: Scheduler started
+2026-03-29 13:45:08 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:45:08] "GET /api/health HTTP/1.1" 200 -
+2026-03-29 13:46:04 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:46:04] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:46:06 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:46:06] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:46:11 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:46:11] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:46:16 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:46:16] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:46:21 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:46:21] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:47:39 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:47:39] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:47:43 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:47:43] "OPTIONS /api/messages HTTP/1.1" 200 -
+2026-03-29 13:47:43 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-29 13:47:44 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:47:44] "[35m[1mPOST /api/messages HTTP/1.1[0m" 201 -
+2026-03-29 13:47:44 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:47:44] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:47:44 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:47:44] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:47:49 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:47:49] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:47:54 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:47:54] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:47:59 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:47:59] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:48:04 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:48:04] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:48:09 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:48:09] "GET /api/messages HTTP/1.1" 200 -
+2026-03-29 13:48:14 [INFO] werkzeug: 127.0.0.1 - - [29/Mar/2026 13:48:14] "GET /api/messages HTTP/1.1" 200 -

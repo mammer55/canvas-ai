@@ -312,7 +312,7 @@ html, body {
   outline: none;
   color: var(--text-primary);
   font-family: var(--font);
-  font-size: 15px;
+  font-size: 16px; /* must be ≥16px or iOS Safari auto-zooms on focus */
   line-height: 1.45;
   resize: none;
   max-height: 120px;
